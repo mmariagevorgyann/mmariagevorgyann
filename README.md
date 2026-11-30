@@ -1,6 +1,6 @@
 ### Hi, I'm Maria 👋
 
-**Full-stack developer**: Java & Spring Boot backends, JavaScript/TypeScript front ends, and browser games. I write tested, readable code.
+**Full-stack developer:** Node.js and Java/Spring Boot backends, JavaScript front ends, real-time apps and interactive 3D websites. I write tested, readable code.
 
 - 🎓 Computer Science, American University of Armenia
 - ☕ Java Web Development training at EPAM (Spring Boot, Spring Security, JUnit, Mockito)
@@ -8,13 +8,18 @@
 - 💼 Available for freelance work on [Upwork](https://www.upwork.com/freelancers/~01f933526873516c8f)
 
 #### Featured projects
-| Project | Stack | Tests |
+| Project | Stack | Proof |
 |---|---|---|
-| [EventHub API](https://github.com/mmariagevorgyann/eventhub-api): event booking REST API with JWT auth | Java 17, Spring Boot 3, Spring Security, JPA, MySQL/H2 | 25 (JUnit, Mockito, MockMvc) |
-| [Nova Drift](https://github.com/mmariagevorgyann/nova-drift): arcade game, [play it](https://mmariagevorgyann.github.io/nova-drift/) | JavaScript, HTML5 Canvas | 12, 100% logic coverage |
-| [TaskBoard](https://github.com/mmariagevorgyann/taskboard): full-stack Kanban app | Node.js, Express, SQLite, vanilla JS | 20 (unit + API) |
+| [Aurel](https://github.com/mmariagevorgyann/aurel): interactive 3D product website, **[open the live site](https://mmariagevorgyann.github.io/aurel/)** | Three.js, WebGL, JavaScript | Works on desktop and mobile |
+| [ShopFlow](https://github.com/mmariagevorgyann/shopflow): e-commerce backend with oversell-safe checkout, idempotent orders and signed payment webhooks | Node.js, Express, SQLite, JWT, Docker | 31 tests, 97% coverage, CI |
+| [LiveDesk](https://github.com/mmariagevorgyann/livedesk): real-time support chat with agent queue, read receipts and reconnect without lost messages | Node.js, WebSockets, SQLite | 18 tests, CI |
+| [EventHub API](https://github.com/mmariagevorgyann/eventhub-api): event booking REST API with JWT auth and roles | Java 17, Spring Boot 3, Spring Security, JPA | 25 tests (JUnit, Mockito) |
+| [CityPulse API](https://github.com/mmariagevorgyann/city-pulse-api): combines 3 public APIs with caching, retries and rate limiting | Node.js, Express | 21 tests |
+| [LayerPaint](https://github.com/mmariagevorgyann/layerpaint): paint-by-layers app with live accuracy scoring, **[play it](https://mmariagevorgyann.github.io/layerpaint/)** | JavaScript, Canvas, PWA | Installable, works offline |
+
+**More:** [TaskBoard QA](https://github.com/mmariagevorgyann/taskboard-qa) (53 Playwright checks, 5 bug reports) · [CSV Cleaner](https://github.com/mmariagevorgyann/csv-cleaner) (Node.js CLI, 22 tests) · [TaskBoard](https://github.com/mmariagevorgyann/taskboard) (Node.js + SQLite Kanban, 20 tests) · [Nova Drift](https://github.com/mmariagevorgyann/nova-drift) (HTML5 game, [play it](https://mmariagevorgyann.github.io/nova-drift/))
 
 #### Tech
-Java · Spring Boot · Spring Security · Hibernate/JPA · SQL/MySQL · REST APIs · JUnit · Mockito · Maven · JavaScript · TypeScript · Node.js · Express · HTML/CSS · Git
+JavaScript · TypeScript · Node.js · Express · WebSockets · Three.js/WebGL · HTML/CSS · Java · Spring Boot · Spring Security · JPA/Hibernate · SQL/MySQL/SQLite · REST APIs · JUnit · Mockito · Playwright · Docker · GitHub Actions
 
 🌐 Portfolio: https://mmariagevorgyann.github.io/ · Languages: English, Armenian, Russian
